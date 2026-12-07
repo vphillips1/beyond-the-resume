@@ -4,11 +4,124 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Beyond the Resume</title>
+    <link rel="stylesheet" href="css/home.css">
+    <script src="js/home.js" defer></script>
 </head>
+
 <body>
 
-    <h1>Beyond the Resume</h1>
-    <p>Welcome to our team portfolio!</p>
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <a class="logo" href="index.html">
+                Beyond the Resume
+            </a>
+
+            <button id="menu-toggle" aria-label="Toggle navigation"
+                    aria-expanded="false" aria-controls="nav-links">
+                Menu
+            </button>
+
+           <ul class="nav-links" id="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#team">Our Team</a></li>
+
+    <li class="dropdown">
+        <button class="dropdown-toggle"
+                id="portfolio-toggle"
+                aria-expanded="false"
+                aria-controls="portfolio-menu">
+            Portfolios ▾
+        </button>
+
+        <ul class="dropdown-menu" id="portfolio-menu">
+            <li><a href="members/verkeiaf.html">Verkeia Foley</a></li>
+            <li><a href="members/xuhanz.html">Xuhan Zhang</a></li>
+            <li><a href="members/member3.html">Nada Salany</a></li>
+            <li><a href="members/member4.html">Hebatallah Tharhan</a></li>
+        </ul>
+    </li>
+</ul> 
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Beyond the Resume</h1>
+
+            <p>
+                Discover the people, skills, experiences,
+                and projects behind our resumes.
+            </p>
+
+            <a href="#team" class="btn">
+                Meet Our Team
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <h2>About Our Team</h2>
+
+            <p>
+                We are a team of students collaborating
+                to create a portfolio website that showcases
+                our individual skills, experiences,
+                interests, and academic projects.
+            </p>
+        </section>
+
+        <!-- Team Members Section -->
+        <section id="team" class="team">
+            <h2>Meet Our Team</h2>
+
+            <div class="team-grid">
+
+    <article class="member-card">
+        <h3>Verkeia Foley</h3>
+        <p>Team Member</p>
+        <a href="members/verkeiaf.html" class="btn">
+            View Portfolio
+        </a>
+    </article>
+
+    <article class="member-card">
+        <h3>Xuhan Zhang</h3>
+    
+        <p>Team Member</p>
+        <a href="members/xuhanz.html" class="btn">
+            View Portfolio
+        </a>
+    </article>
+
+    <article class="member-card">
+        <h3>Nada Salany</h3>
+        <p>Team Member</p>
+        <a href="members/member3.html" class="btn">
+            View Portfolio
+        </a>
+    </article>
+
+    <article class="member-card">
+        <h3>Hebatallah Tharhan</h3>
+        <p>Team Member</p>
+        <a href="members/member4.html" class="btn">
+            View Portfolio
+        </a>
+    </article>
+
+</div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Beyond the Resume.</p>
+        <p>CIS 375 - Software Engineering</p>
+    </footer>
 
 </body>
 </html>
