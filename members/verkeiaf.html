@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>My Profile | Beyond the Resume</title>
+    <title>Verkeia Foley | Software Developer</title>
 
     <link rel="stylesheet" href="../css/verkeiaf.css">
 </head>
@@ -14,125 +14,281 @@
 <body>
 
     <!-- Navigation -->
-    <header>
-        <nav>
-            <a href="../index.html">Home</a>
-            <a href="#about">About Me</a>
-            <a href="#education">Education</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
+      <header class="header">
+        <nav class="navbar">
+            <a href="../index.html" class="logo-home">Home</a>
+
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="theme-toggle" aria-label="Toggle dark mode">
+                🌙
+            </button>
         </nav>
     </header>
 
-    <!-- Introduction -->
-    <section id="intro">
+       <main>
 
-        <h1>Hello, I'm Verkeia Foley!</h1>
+        <!-- Hero Section -->
+        <section id="intro" class="hero">
 
-         <img src="../images/verkeiaf/verkeiaf-profilepic.jpeg" alt="Verkeia Foley" class="profile-picture">
+            <div class="hero-content">
 
-        <h2>Welcome to My Profile</h2>
+                <p class="hero-greeting">Hello, I'm</p>
 
-        <p>
-            I am a student attending the University of Michigan - Dearborn. I am interested in technology,
-            software development, and learning new skills.
-        </p>
+                <h1>Verkeia Foley</h1>
 
-    </section>
+                <h2>Software Developer</h2>
 
-    <!-- About Me -->
-    <section id="about">
-        <h2>About Me</h2>
+                <p>
+                    Computer Science student and software developer
+                    passionate about building applications, solving
+                    problems, and creating meaningful technology.
+                </p>
 
-      <p>
-        My journey into software development began in 2020 when I attended
-        a workshop that introduced me to the world of coding and sparked
-        an interest that would eventually lead to a career change. That
-        experience motivated me to pursue programming more seriously and
-        take the next step toward becoming a software developer.
-     </p>
-      <p>
-        To strengthen my technical foundation, I enrolled in an intensive
-        six-month C# .NET bootcamp, where I developed skills in C#
-        programming, SQL database management, and the .NET Framework.
-        Following the bootcamp, I transitioned into an enterprise
-        environment, where I spent over two years gaining hands-on
-        experience, working with different technologies, and learning
-        how software development operates in a professional setting.
-      </p>
-      <p>
-        As a software engineer, I enjoy solving problems, building reliable
-        applications, and exploring ways technology can improve the user
-        experience. I particularly enjoy user interface development and
-        the process of turning ideas into functional, meaningful solutions.
-      </p>
-      <p>
-        Beyond my technical experience, I value collaboration, adaptability,
-        and continuous learning. I enjoy working with others, sharing ideas,
-        and challenging myself to grow both professionally and personally.
-        My goal is to continue expanding my skills as a developer while
-        contributing to projects that create meaningful and lasting solutions.
-      </p>
-    
-    </section>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn">View My Projects</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
 
-    <!-- Education -->
-    <section id="education">
-        <h2>Education</h2>
+            </div>
 
-        <p>School: University of Michigan - Dearborn</p>
-        <p>Major: Computer Science</p>
-        <p>Relevant Coursework: Data Structures, Algorithms, Software Engineering</p>
-    </section>
+            <div class="hero-image">
+                <img
+                    src="../images/verkeiaf/verkeiaf-profilepic.jpeg"
+                    alt="Professional profile photo of Verkeia Foley">
+            </div>
 
-    <!-- Skills -->
-    <section id="skills">
-        <h2>Technical Skills</h2>
+        </section>
 
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>C#</li>
-            <li>C++</li>
-            <li>SQL</li>
-            <li>Angular</li>
-            <li>Python </li>
-            <li>Git and GitHub</li>
-        </ul>
-    </section>
+        <!-- About Me -->
+        <section id="about" class="section">
 
-    <!-- Projects -->
-    <section id="projects">
-        <h2>My Projects</h2>
+            <h2>About Me</h2>
 
-        <p>
-            This section will showcase projects I have completed
-            and the technologies I used.
-        </p>
-    </section>
+            <p>
+                My journey into software development began in 2020
+                when I attended a workshop that introduced me to
+                coding and sparked my interest in technology.
+            </p>
 
-    <!-- Experience -->
-    <section id="experience">
-        <h2>Experience</h2>
+            <p>
+                I completed an intensive six-month C# .NET bootcamp,
+                where I developed experience in C#, SQL, and the
+                .NET Framework. I then transitioned into an
+                enterprise environment, gaining over two years
+                of hands-on professional experience.
+            </p>
 
-        <p> This section will contain my work experience, volunteering,
-           leadership, or other relevant experience here.</p>
-    </section>
+            <p>
+                I enjoy solving problems, developing reliable
+                applications, and creating user-friendly experiences.
+                I value teamwork, adaptability, and continuous learning.
+            </p>
 
-    <!-- Contact -->
-    <section id="contact">
-        <h2>Contact Me</h2>
+        </section>
 
-        <p>Email: verkeiap@umich.edu</p>
-        <p>LinkedIn: <a href="https://www.linkedin.com/in/verkeia-foley" target="_blank">Connect with me on LinkedIn</a></p>
+        <!-- Education -->
+        <section id="education" class="section">
 
-        <a href="../index.html">Back to Home</a>
-    </section>
+            <h2>Education</h2>
 
-    <!-- JavaScript -->
-    <script src="../js/script.js"></script>
+            <div class="content-card">
+                <h3>University of Michigan-Dearborn</h3>
+                <p>Computer Science</p>
+                <p>Relevant Coursework:</p>
+
+                <ul>
+                    <li>Data Structures</li>
+                    <li>Algorithms</li>
+                    <li>Software Engineering</li>
+                </ul>
+            </div>
+
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" class="section">
+
+            <h2>Professional Experience</h2>
+
+            <div class="content-card">
+                <h3>Software Development Experience</h3>
+
+                <p>
+                    Over two years of experience working in an
+                    enterprise environment and applying software
+                    development concepts and technologies.
+                </p>
+
+                <p>
+                    Technologies: C#, .NET, SQL
+                </p>
+            </div>
+
+            <div class="content-card">
+                <h3>C# .NET Software Development Bootcamp</h3>
+
+                <p>
+                    Completed an intensive six-month training
+                    program focused on programming, databases,
+                    and application development.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section">
+
+            <h2>Technical Skills</h2>
+
+            <div class="skills-container">
+
+                <div class="skill-card">
+                    <h3>Front-End</h3>
+                    <p>HTML, CSS, JavaScript, Angular</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Back-End</h3>
+                    <p>C#, .NET, C++, Python</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Database</h3>
+                    <p>SQL</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Development Tools</h3>
+                    <p>Git, GitHub</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section">
+
+            <h2>Featured Projects</h2>
+
+            <div class="projects-container">
+
+                <div class="project-card">
+
+                     <img
+                        src="../images/verkeiaf/quick-scheduler.png"
+                        alt="Quick Scheduler application screenshot"
+                        class="project-image">
+
+                    <h3>Quick Scheduler</h3>
+
+                    <p>
+                        Scheduling app designed to help you effortlessly track and manage all 
+                        your appointments quickly and easily. In this project, I am using ASP.NET Core MVC.
+                        I've implemented a relational database using Microsoft SQL Server, managed through 
+                        SQL server management studio. 
+                    </p>
+                      <a href="https://github.com/vphillips1/QuickScheduler" target="_blank" rel="noopener noreferrer" class="learn-more-btn">Learn More</a>
+                    <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+
+                </div>
+
+                <div class="project-card">
+                    <img
+                        src="../images/verkeiaf/design-publishing.png"
+                        alt="Design Publishing Agency application screenshot"
+                        class="project-image">
+                    <h3>Design Publishing Agency</h3>
+
+                    <p>
+                        Design publishing application that hosts a variety of creative coloring books and journals for children.
+                        In this project, I am using html and css to create a visually appealing and user-friendly interface. 
+                        The application allows users to browse coloring books and journals,
+                        that are available on amazon for purchase.
+                    </p>
+                         <a href="https://github.com/vphillips1/DesignPublishingAgency" target="_blank" rel="noopener noreferrer" class="learn-more-btn">Learn More</a>
+                    <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+
+                </div>
+
+                <div class="project-card">
+                    <img
+                        src="../images/verkeiaf/speech-application.png"
+                        alt="Speech Application application screenshot"
+                        class="project-image">
+                    <h3>Speech Application</h3>
+
+                    <p>
+                        Speech recognition application that allows users to convert their voice input into text. The application 
+                        will need to be ran in a virtual environment. In this project, I am using Python to implement the speech recognition functionality,
+                         allowing users to interact with the application using their voice.
+                    </p>
+                         <a href="https://github.com/vphillips1/SpeechApplication" target="_blank" rel="noopener noreferrer" class="learn-more-btn">Learn More</a>
+                    <p><strong>Technologies:</strong> Python</p>
+
+                </div>
+
+                <div class="project-card">
+                    <img
+                        src="../images/verkeiaf/weather-wonder.png"
+                        alt="Weather Wonder Application application screenshot"
+                        class="project-image">
+                    <h3>Weather Wonder Application</h3>
+
+                    <p>
+                        Weather application that provices users with real time weather information for their location. Used a weather API to fetch weather data and display it in a user-friendly format. 
+
+                    </p>
+                    <a href="https://github.com/vphillips1/Weather-Wonder-App" target="_blank" rel="noopener noreferrer" class="learn-more-btn">Learn More</a>
+                    <p><strong>Technologies:</strong> C#, CSS, HTML</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section">
+
+            <h2>Let's Connect</h2>
+
+            <p>
+                I'm always interested in connecting with others
+                in technology and exploring new opportunities.
+            </p>
+
+            <p>
+                Email:
+                <a href="mailto:verkeiap@umich.edu">verkeiap@umich.edu</a>
+            </p>
+
+            <p>
+                <a href="https://www.linkedin.com/in/verkeia-foley"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    LinkedIn
+                </a>
+            </p>
+
+        </section>
+
+    </main>
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Verkeia Foley. All Rights Reserved.</p>
+    </footer>
+
+    <script src="../js/verkeiaf.js"></script>
 
 </body>
 </html>
