@@ -1,0 +1,210 @@
+:root {
+    --sage: #A8B99A;
+    --dark-green: #526B55;
+    --forest: #344B38;
+    --pink: #F7E4E9;
+    --dark-pink: #D99BAA;
+    --cream: #FFF9F5;
+    --white: #FFFFFF;
+    --text: #414A40;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: var(--cream);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+/* Navigation */
+header {
+    background-color: var(--dark-green);
+    padding: 18px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--pink);
+}
+
+/* Main Sections */
+section {
+    max-width: 1050px;
+    margin: 45px auto;
+    padding: 55px 65px;
+    background-color: var(--white);
+    border-radius: 16px;
+    box-shadow: 0 5px 22px rgba(52, 75, 56, 0.06);
+    scroll-margin-top: 90px;
+}
+
+/* Introduction */
+#intro {
+    text-align: center;
+    background-color: var(--pink);
+    padding: 75px 50px;
+    margin-top: 35px;
+}
+
+#intro h1 {
+    color: var(--forest);
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+#intro h2 {
+    color: var(--dark-green);
+    margin: 20px 0 12px;
+}
+
+#intro p {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* Profile Picture */
+.profile-picture {
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid var(--white);
+    outline: 3px solid var(--sage);
+    margin: 10px auto;
+    display: block;
+}
+
+/* Headings */
+section h2 {
+    color: var(--forest);
+    font-size: 28px;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 3px solid var(--pink);
+}
+
+section h3 {
+    color: var(--dark-green);
+    font-size: 19px;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+/* Paragraphs */
+section p {
+    margin-bottom: 18px;
+}
+
+/* Lists */
+section ul {
+    padding-left: 25px;
+    margin: 12px 0 20px;
+}
+
+section li {
+    padding: 5px 0;
+}
+
+section li::marker {
+    color: var(--dark-pink);
+}
+
+/* Projects */
+#projects h3 {
+    background-color: var(--pink);
+    padding: 12px 18px;
+    border-radius: 8px;
+    border-left: 5px solid var(--sage);
+}
+
+/* Contact Section */
+#contact {
+    background-color: var(--pink);
+}
+
+#contact h2 {
+    border-bottom-color: var(--sage);
+}
+
+#contact a {
+    color: var(--dark-green);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    color: var(--dark-pink);
+    text-decoration: underline;
+}
+
+/* Smooth Hover Effects */
+section {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#projects h3:hover {
+    background-color: #F2D8DF;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    header {
+        padding: 15px;
+    }
+
+    nav {
+        gap: 12px 18px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    section {
+        margin: 20px 12px;
+        padding: 30px 22px;
+    }
+
+    #intro {
+        padding: 45px 20px;
+    }
+
+    #intro h1 {
+        font-size: 29px;
+    }
+
+    .profile-picture {
+        width: 155px;
+        height: 155px;
+    }
+
+    section h2 {
+        font-size: 24px;
+    }
+}
